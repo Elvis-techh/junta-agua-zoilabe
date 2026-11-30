@@ -144,3 +144,17 @@ usual routes, which check permissions and mask as always. Keep it that way.
   what it was opened with, never with the props: a reading already on its way
   can change those under an open `Dialog`. A new field goes into that form's
   `…Form` and `…Changes`, and its route leaves what is not sent as it is.
+
+## Keyboard and scrolling on a phone
+
+On a phone, no screen brings up the keyboard by itself: it comes up when the
+person taps a field, so the whole screen can be read first. On a computer the
+first field is ready for typing, as before (`src/viewport.ts`; a test reads
+every screen for this).
+
+While typing on a phone, the top and bottom bars step aside. On a form's last
+field, the button that goes on stays just above the keyboard; before that, the
+next field shows instead. Whenever something is below what can be
+seen, on a screen or in a panel, a "Hay más abajo" pill says so; tapping it
+closes the keyboard and brings the rest up (`src/viewport.ts`,
+`src/components/MoreBelow.tsx`).

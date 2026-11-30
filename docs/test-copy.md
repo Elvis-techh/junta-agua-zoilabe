@@ -95,7 +95,7 @@ The phases, and what "done" means for each, are in the table at the end of the
    forms and receipts. A test that needs real data or the real address (Phase
    2's month beside the real receipt book, Phase 3's guest at the real address)
    cannot run here: ask the board how to run it before the phase ends.
-6. **Mark it done.** A pull request updates `README.md`'s Status. The phase
+6. **Mark it done.** A pull request updates `docs/status.md`. The phase
    table changes in the board's plan, and its snapshot here is then refreshed.
 
 ## What it is not

@@ -139,9 +139,10 @@ permissions and mask as always. Keep it that way. Full rules:
 4. **Done means:** a test that fails without the change and passes with it,
    `npm run typecheck` and `npm test` green, the **Tests** check green (do not
    merge a red one), and the docs updated in the same pull request.
-5. **Docs to update:** `README.md` (how to run, test and use what changed),
-   `docs/app-plan.md` (what is built and what comes next, and any decision only
-   as the board or owner made it), `docs/postgres-readiness.md` when it applies,
+5. **Docs to update:** `docs/status.md` (a dated entry for what was built or
+   decided), `docs/app-plan.md` (what is built and what comes next, and any
+   decision only as the board or owner made it), `README.md` only when how to
+   run or test the app changes, `docs/postgres-readiness.md` when it applies,
    and this file when it changes how work is done here.
 6. **Merge, deploy and release each need their own explicit request.** If
    something broke, revert the pull request (GitHub's Revert button). Never
