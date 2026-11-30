@@ -15,7 +15,7 @@ changing how money, permissions or the history log work.
 .
 ├── frontend/   Installable web app (PWA) for phones and computers — React + Vite
 ├── backend/    HTTP API, business rules and database migrations — Fastify + SQLite
-└── docs/       The app plan, deployment notes and the runbook
+└── docs/       The app plan, design rules, deployment notes and the runbook
 ```
 
 ## Status
