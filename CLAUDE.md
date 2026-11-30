@@ -109,6 +109,23 @@ most often:
 - Look at it at phone size with the height cut to about 380 px, and press the
   buttons by touch.
 
+## Live changes
+
+What one person saves shows on the others' open apps (`backend/src/routes/live.ts`,
+`frontend/src/live.ts`). The server sends only the newest history log number,
+never data; each app reads again through the usual routes, which check
+permissions and mask as always. Keep it that way. Full rules:
+[docs/design-rules.md](docs/design-rules.md).
+
+- A screen that reads data includes `const live = useLive()` among what the
+  reading depends on (a test fails without it), and gives each reading to
+  `useNewest()` so an older answer never replaces a newer one.
+- Reading again never overwrites what is typed and never puts the screen back
+  to "Cargando…". What a person is about to save never changes without them
+  knowing (`Dialog`, `useLiveHold`).
+- A form that corrects a record sends only what was changed in it
+  (`householdChanges`, `personChanges` in `frontend/src/census.ts`).
+
 ## How changes flow
 
 1. **One change per branch, from the latest `main`**, named for its purpose
